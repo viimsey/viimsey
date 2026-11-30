@@ -1,4 +1,5 @@
 <div align="center">
+guys pls vote me im like the og :// 2024 https://m.youtube.com/watch?v=p7DUXILAuow 
   <img src="https://komarev.com/ghpvc/?username=your-viimsey&color=000000&style=plastics&label=mob"
     </div>
   
